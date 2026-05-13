@@ -1,0 +1,43 @@
+{
+  "wage_rates": {
+    "FOH": 18.00,
+    "BOH": 20.00,
+    "Manager": 22.00,
+    "Unclassified": 18.00
+  },
+  "inactive": ["Employee1", "Employee2", "Employee3", "Employee4"],
+  "classifications": {
+    "Alice":          { "house": "FOH", "role": "Busser" },
+    "Ben":            { "house": "FOH", "role": "Busser" },
+    "Carlos":         { "house": "FOH", "role": "Server" },
+    "Diana":          { "house": "FOH", "role": "Server" },
+    "Ethan":          { "house": "FOH", "role": "Manager" },
+    "Fiona":          { "house": "FOH", "role": "Server" },
+    "George":         { "house": "FOH", "role": "Server" },
+    "Hannah":         { "house": "FOH", "role": "Server" },
+    "Ivan":           { "house": "FOH", "role": "Server" },
+    "Jess":           { "house": "FOH", "role": "Server" },
+    "Kevin":          { "house": "FOH", "role": "Manager" },
+    "Laura":          { "house": "FOH", "role": "Server" },
+    "Marcus":         { "house": "FOH", "role": "Server" },
+    "Nina":           { "house": "FOH", "role": "Manager" },
+    "Olivia":         { "house": "FOH", "role": "Server" },
+
+    "Aaron":          { "house": "BOH", "role": "Kitchen" },
+    "Bruno":          { "house": "BOH", "role": "Kitchen" },
+    "Cesar":          { "house": "BOH", "role": "Kitchen" },
+    "David":          { "house": "BOH", "role": "Kitchen" },
+    "Eduardo":        { "house": "BOH", "role": "Kitchen" },
+    "Felix":          { "house": "BOH", "role": "Kitchen" },
+    "Gabriel":        { "house": "BOH", "role": "Kitchen" },
+    "Hugo":           { "house": "BOH", "role": "Kitchen" },
+    "Ian":            { "house": "BOH", "role": "Kitchen" },
+    "Jorge":          { "house": "BOH", "role": "Kitchen" },
+    "Leo":            { "house": "BOH", "role": "Kitchen" },
+    "Miguel":         { "house": "BOH", "role": "Kitchen" },
+    "Nathan":         { "house": "BOH", "role": "Kitchen" },
+    "Omar":           { "house": "BOH", "role": "Kitchen" },
+    "Paulo":          { "house": "BOH", "role": "Kitchen" },
+    "Ramon":          { "house": "BOH", "role": "Kitchen" }
+  }
+}
